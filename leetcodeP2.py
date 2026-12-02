@@ -41,7 +41,7 @@ while result:
     print(result.val, end=" ")
     result = result.next
                 
-                
+             
                 
                 
                 
